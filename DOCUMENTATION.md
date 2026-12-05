@@ -195,4 +195,5 @@ Loaded free from Google Fonts on every page:
 ## Brand email design (Dec 2026)
 - Homepage: Client work → article 04 "Email design — Brand campaigns" (right after the Azzurro emails), `#email-brands`. 18 previews in a 6-column grid (`.ads.ads6`), each linking to its email on the gallery page. Previews: `assets/img/emails/*-top.jpg`.
 - Gallery page `work/emails.html`: 18 full-length emails (`assets/img/emails/*.jpg`, 900px wide) grouped by Food & drink, Beauty, Jewelry & accessories, Fashion & apparel. Each figure has an id (e.g. `#sephora-ouai`) and is outlined when linked to directly.
+- Labeled as concept mockups (not client work, not affiliated with the brands): "Concept mockups" in the homepage title line, description and tags; a highlighted `.mock-note` notice at the top of `work/emails.html`.
 - Brands: CupcakeLab, Cafe Roo, The Nut Co., Riviera, Sephora (OUAI, Fenty Beauty, Biossance), F&C Jewelry, CLN, ANTA, Raishma, Massimo Dutti, Stepevoli.
