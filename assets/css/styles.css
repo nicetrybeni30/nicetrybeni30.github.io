@@ -260,3 +260,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px}
 .eframe:hover img{opacity:.88}
 @media (max-width:1024px){.emails{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:700px){.emails{grid-template-columns:1fr 1fr}}
+/* brand email gallery (Dec 2026) */
+.ads6{grid-template-columns:repeat(6,1fr)}
+.gal-cap .ebrand{display:block;color:var(--fg);font-weight:700;letter-spacing:.02em}
+.gal-cap .etype{display:inline-block;margin-top:6px;padding:2px 8px;border:1px solid var(--rule);border-radius:99px;font-size:10px;text-transform:uppercase;letter-spacing:.08em}
+.emails figure{scroll-margin-top:90px}
+.emails figure:target .eframe{outline:2px solid var(--accent,#e8195a);outline-offset:3px}
+@media (max-width:1024px){.ads6{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:700px){.ads6{grid-template-columns:repeat(2,1fr)}}

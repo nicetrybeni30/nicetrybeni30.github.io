@@ -191,3 +191,8 @@ Loaded free from Google Fonts on every page:
 - Case study `work/azzurro.html#email`: 5 full-length emails (`assets/img/azzurro/email/*.jpg`, 900px wide), `.emails` grid in styles.css.
 - Emails are spec/concept work built from azzurrohotels.com content; source generator lives outside the repo (`az5/gen.py`).
 - Cache-bust bumped to `?v=9`.
+
+## Brand email design (Dec 2026)
+- Homepage: Client work → article 04 "Email design — Brand campaigns" (right after the Azzurro emails), `#email-brands`. 18 previews in a 6-column grid (`.ads.ads6`), each linking to its email on the gallery page. Previews: `assets/img/emails/*-top.jpg`.
+- Gallery page `work/emails.html`: 18 full-length emails (`assets/img/emails/*.jpg`, 900px wide) grouped by Food & drink, Beauty, Jewelry & accessories, Fashion & apparel. Each figure has an id (e.g. `#sephora-ouai`) and is outlined when linked to directly.
+- Brands: CupcakeLab, Cafe Roo, The Nut Co., Riviera, Sephora (OUAI, Fenty Beauty, Biossance), F&C Jewelry, CLN, ANTA, Raishma, Massimo Dutti, Stepevoli.
